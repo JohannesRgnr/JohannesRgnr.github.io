@@ -8,6 +8,7 @@ Personal site. Plain HTML and CSS, no build step. `player.js` loads a Vimeo, You
 - The menu and footer are repeated in each page, so change them in all six.
 - `style.css`: colours and type are set at the top.
 - `theme.js`: light/dark switch. The dark colours are in `style.css` under `data-theme=dark`.
+- `mail.js`: builds the email link in the footer, to keep the address out of the page source.
 - `404.html`: sends links from the old site to the matching page.
 
 To preview locally, run `python3 -m http.server` here and open http://localhost:8000.
