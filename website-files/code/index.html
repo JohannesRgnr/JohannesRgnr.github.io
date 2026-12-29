@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://player.vimeo.com https://www.youtube-nocookie.com https://w.soundcloud.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instruments and code, Johannes Regnier</title>
+<meta name="description" content="Embedded synthesizers, sequencers, Kyma filters and reverbs, and Pure Data externals by Johannes Regnier.">
+<meta name="theme-color" content="#f6f8f9">
+<meta property="og:title" content="Instruments and code, Johannes Regnier">
+<meta property="og:description" content="Embedded synthesizers, sequencers, Kyma filters and reverbs, and Pure Data externals by Johannes Regnier.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://johannesrgnr.github.io/images/time-unfolded-wall.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b1a78'/%3E%3Cpath d='M0 16Q8 2 16 16T32 16' fill='none' stroke='%23d2d9dd' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+<script src="../theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <a class="home" href="../">Johannes Regnier</a>
+  <nav aria-label="Main">
+    <a href="../works/">Works</a>
+    <a href="../code/" aria-current="page">Instruments and code</a>
+    <a href="../spatial/">Spatial audio</a>
+    <a href="../teaching/">Teaching</a>
+    <a href="../writing/">Publications</a>
+  </nav>
+</header>
+
+<main class="sec" id="main">
+  <h1>Instruments and code</h1>
+  <div>
+<h2>Embedded software development</h2>
+    <article class="item">
+      <h3>MIDI synthesizer, STM32F407G Discovery board</h3>
+      <div><ul class="dots"><li>MIDI USB Host mode, for an external USB MIDI keyboard or controller</li><li>5 oscillators: virtual analog bandlimited sawtooth, bandlimited pulse wave, FM, sine, sub oscillator</li><li>4-pole resonant lowpass filter (TPT, zero-delay feedback)</li><li>3 exponential ADSR envelopes</li><li>Effects: bitcrusher / rate decimator, stereo dub delay</li><li>2-inch LCD, LVGL library</li></ul><p class="links"><a href="https://github.com/JohannesRgnr/stm32f407g_MES_MiniSynth">Source code</a></p><img class="tall" src="../images/minisynth.jpg" width="697" height="870" loading="lazy" alt="STM32 development board wired to a breadboard with potentiometers and an LCD."></div>
+    </article>
+    <article class="item">
+      <h3>Micro Tracker v.2</h3>
+      <div><p>8 tracks, 3-voice polyphony per track, 192 ppqn.</p><p>Polymeters and polyrhythms, trig probabilities and conditions, randomization, random walk, Markov chains, pitch scaling, chord generation, arpeggiator, CC control, retrig, micro-timing. MIDI clock in and out.</p><figure class="player"><button type="button" class="screen" style="aspect-ratio:16/9" data-embed="https://player.vimeo.com/video/470485134?autoplay=1&amp;dnt=1" data-title="Micro Tracker v.2" aria-label="Play video: Micro Tracker v.2 (loads from Vimeo)"><img src="../images/video-micro-tracker-2.jpg" width="1154" height="648" loading="lazy" alt=""><span>Play video</span></button><figcaption>Micro Tracker v.2, 0:29. Loads from <a href="https://vimeo.com/470485134">Vimeo</a>.</figcaption></figure></div>
+    </article>
+    <article class="item">
+      <h3>Micro Tracker</h3>
+      <div><p>8-track tracker for microcontroller, similar to Protracker or OctaMED on the Amiga.</p><p>4 FX slots per step and per channel, trig probabilities, randomization, retrig, CC automation, chord and arpeggio modes. 96 ppqn, MIDI clock out, MIDI over USB, touchscreen control.</p><figure class="player"><button type="button" class="screen" style="aspect-ratio:16/9" data-embed="https://player.vimeo.com/video/444009005?autoplay=1&amp;dnt=1" data-title="Micro Tracker" aria-label="Play video: Micro Tracker (loads from Vimeo)"><img src="../images/video-micro-tracker.jpg" width="1154" height="648" loading="lazy" alt=""><span>Play video</span></button><figcaption>Micro Tracker, 0:49. Loads from <a href="https://vimeo.com/444009005">Vimeo</a>.</figcaption></figure></div>
+    </article>
+    <article class="item">
+      <h3>Modal synthesizer, STM32F7 development board</h3>
+      <div><p>16-band resonator based on zero-delay feedback bandpass filters, Dattorro stereo plate reverb, stereo ping-pong delay, integrated sequencer. Touchscreen control.</p><img src="../images/modal-synth.jpg" width="900" height="674" loading="lazy" alt="Touchscreen with a resonator control surface and filter settings."><figure class="player"><button type="button" class="track" style="--h:166px" data-embed="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F297182097&amp;color=%231b1a78&amp;auto_play=true&amp;show_teaser=false&amp;visual=false" data-title="STM32F7 Demo" aria-label="Play audio: STM32F7 Demo (loads from SoundCloud)"><span>Play audio</span></button><figcaption>STM32F7 Demo. Loads from <a href="https://soundcloud.com/johannes-r/stm32f7-demo">SoundCloud</a>.</figcaption></figure></div>
+    </article>
+    <article class="item">
+      <h3>Dynamical systems</h3>
+      <div><p>Swarm, spring-mass system, gravity-based sequencer and orbital dynamics, implemented on microcontrollers. Data sent as OSC messages.</p><figure class="player"><button type="button" class="screen" style="aspect-ratio:16/9" data-embed="https://player.vimeo.com/video/444008772?autoplay=1&amp;dnt=1" data-title="Dynamical Systems 1" aria-label="Play video: Dynamical Systems 1 (loads from Vimeo)"><img src="../images/video-dynamical-systems.jpg" width="1154" height="648" loading="lazy" alt=""><span>Play video</span></button><figcaption>Dynamical Systems 1, 1:31. Loads from <a href="https://vimeo.com/444008772">Vimeo</a>.</figcaption></figure></div>
+    </article>
+    <article class="item">
+      <h3>4 CV inputs to USB, utility device</h3>
+      <div><ul class="dots"><li>CV to OSC (Open Sound Control), range −5 V to +5 V</li><li>CV to MIDI CC, range −5 V to +5 V</li><li>CV/Gate to MIDI, 1 V/octave standard, range 0 to 5 V (5 octaves)</li><li>4-channel oscilloscope and 4-channel frequency counter</li><li>OLED screen, 12-bit ADC</li></ul><img src="../images/cv-to-usb.jpg" width="1190" height="892" loading="lazy" alt="Blue desktop device with a small screen, a knob and four CV input jacks."></div>
+    </article>
+<h2>Kyma</h2>
+    <article class="item">
+      <h3>Zero-delay feedback filters</h3>
+      <div><p>Filter prototypes for <a href="https://kyma.symbolicsound.com/">Symbolic Sound Kyma 7</a>. Design and programming by Johannes Regnier and Cristian Vogel for <a href="https://www.cristianvogel.com/neverenginelabs/product/kyma-capsules-vol-2-zdf-filters">NeverEngine Labs</a> (Kyma Capsules Vol. 2: ZDF Filters).</p><figure class="player"><button type="button" class="track" style="--h:320px" data-embed="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F805596735&amp;color=%231b1a78&amp;auto_play=true&amp;show_teaser=false&amp;visual=false" data-title="Kyma Capsules Vol. 2: ZDF Filters, audio demos" aria-label="Play audio: Kyma Capsules Vol. 2: ZDF Filters, audio demos (loads from SoundCloud)"><span>Play audio</span></button><figcaption>Kyma Capsules Vol. 2: ZDF Filters, audio demos. Loads from <a href="https://soundcloud.com/johannes-r/sets/kyma-capsules-vol2-zdf-filters-audio-demos">SoundCloud</a>.</figcaption></figure><figure class="player"><button type="button" class="screen" style="aspect-ratio:16/9" data-embed="https://player.vimeo.com/video/427736705?autoplay=1&amp;dnt=1" data-title="Morphing Xpander filter on Kyma 7" aria-label="Play video: Morphing Xpander filter on Kyma 7 (loads from Vimeo)"><img src="../images/video-xpander-filter.jpg" width="1154" height="648" loading="lazy" alt=""><span>Play video</span></button><figcaption>Morphing Xpander filter on Kyma 7, 0:26. Loads from <a href="https://vimeo.com/427736705">Vimeo</a>.</figcaption></figure><figure class="player"><button type="button" class="screen" style="aspect-ratio:16/9" data-embed="https://www.youtube-nocookie.com/embed/QtZa6HiHKM0?autoplay=1" data-title="Kyma Capsules Vol. 2: ZDF" aria-label="Play video: Kyma Capsules Vol. 2: ZDF (loads from YouTube)"><b>Kyma Capsules Vol. 2: ZDF</b><span>Play video</span></button><figcaption>Kyma Capsules Vol. 2: ZDF. Loads from <a href="https://www.youtube.com/watch?v=QtZa6HiHKM0">YouTube</a>.</figcaption></figure></div>
+    </article>
+    <article class="item">
+      <h3>Reverberation algorithms</h3>
+      <div><p>Implemented on Symbolic Sound Kyma 7.</p><ul class="dots"><li><a href="https://kyma.symbolicsound.com/library/netverb-8-another-fdn-reverb/">NetVerb-8</a>, feedback delay network</li><li><a href="https://kyma.symbolicsound.com/library/feedback-delay-network-reverb/">Feedback Delay Network</a></li><li><a href="https://kyma.symbolicsound.com/library/void-v-2-void-quad/">Void</a>, reverse-engineered version of the Eventide Black Hole algorithm, with an additional quadraphonic version</li><li><a href="https://kyma.symbolicsound.com/library/dattorro-plate-reverberator/">Dattorro plate reverberator</a></li></ul></div>
+    </article>
+<h2>Pure Data and JUCE</h2>
+    <article class="item">
+      <h3>Pure Data externals</h3>
+      <div><p><a href="http://msp.ucsd.edu/software.html">Pure Data</a> externals for Mac (Intel), Linux and Windows.</p><ul class="dots"><li><b>fumio~</b>: digital model of the Korg MS-20 filter, derived from Miller Puckette’s bob~ (4th-order Runge-Kutta)</li><li><b>ota~</b>: digital model of a classic 4-pole OTA filter, derived from Miller Puckette’s bob~ (4th-order Runge-Kutta)</li><li><b>ring64~</b>: 64-band zero-delay feedback filterbank</li><li><b>zdsv~</b>: zero-delay feedback state variable filter</li></ul><p class="links"><a href="https://github.com/JohannesRgnr/Pure-Data-externals">Source code</a></p></div>
+    </article>
+    <article class="item">
+      <h3>Buchla lowpass gate</h3>
+      <div><p>Implementation in JUCE of: J. Parker and S. D’Angelo, “A Digital Model of the Buchla Lowpass-Gate,” in <i>Proc. 16th Intl. Conf. Digital Audio Effects (DAFx-13)</i>, pp. 278–285, Maynooth, Ireland, 2013.</p><p>Stanford/CCRMA Summer Workshop 2017, “Virtual Analog Models of Audio Circuitry.”</p></div>
+    </article>
+  </div>
+</main>
+
+<footer class="foot" id="contact">
+  <span class="mail" data-user="webcontact" data-host="johannesregnier" data-tld="com">Email address shown with JavaScript on</span>
+  <div class="else">
+    <a href="https://soundcloud.com/johannes-r">SoundCloud</a>
+    <a href="https://github.com/JohannesRgnr">GitHub</a>
+    <a href="https://vimeo.com/johannesregnier">Vimeo</a>
+    <a href="https://www.discogs.com/artist/74224-Johannes-Regnier">Discogs</a>
+    <a href="../privacy/">Privacy</a>
+  </div>
+</footer>
+<script src="../player.js"></script>
+<script src="../mail.js"></script>
+</body>
+</html>
