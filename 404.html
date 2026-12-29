@@ -1,15 +1,9 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://player.vimeo.com https://www.youtube-nocookie.com https://w.soundcloud.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found, Johannes Regnier</title><link rel="stylesheet" href="/style.css">
 <script src="/theme.js"></script>
-<script>
-/* Send links to the old Berta site to the matching page. */
-const p = location.pathname;
-const to = p.startsWith('/works-selection') ? '/works/'
-  : p.startsWith('/coding-design-research/spatial') ? '/spatial/'
-  : p.startsWith('/coding-design-research/conf') ? '/writing/'
-  : p.startsWith('/coding-design-research') ? '/code/'
-  : p.startsWith('/contact') ? '/#contact' : '';
-if (to) location.replace(to);
-</script></head>
+<script src="/redirect.js"></script></head>
 <body><main class="sec"><h1>Page not found</h1><p>This address doesn’t exist on the site. <a href="/">Go to the home page</a></p></main></body></html>

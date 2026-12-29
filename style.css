@@ -70,7 +70,7 @@ nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickn
 .year,.dated span:first-child{font-variant-numeric:tabular-nums}
 .work p,.item p{max-width:68ch}
 .work p{margin-top:.4rem}
-.item p+p,.item p+ul{margin-top:.5rem}
+.item p+p,.item p+ul,.item ul+p{margin-top:.5rem}
 .work dl{margin-top:.6rem}
 .work dl div{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);gap:0 1.25rem;padding:.08rem 0}
 dt{color:var(--muted)}
